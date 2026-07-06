@@ -37,50 +37,57 @@ The project follows the **MVC Architecture**, ensuring clean code organization, 
 
 # 📸 Screenshots
 
-## Home Page
+## Doctor-Appoinment Home Page
 
-![Home](screenshots/home.png)
+![Home]<img width="2850" height="1542" alt="Screenshot 2026-07-06 115642" src="https://github.com/user-attachments/assets/21d0bd3e-8bcb-4877-92c2-78c44baff116" />
+<img width="2364" height="1542" alt="D-Home" src="https://github.com/user-attachments/assets/7ac82c34-a506-4671-a901-b82ff874bbf2" />
 
----
-
-## Shop Page
-
-![Shop](screenshots/shop.png)
 
 ---
 
-## Product Details
+## Doctor List Page
 
-![Product](screenshots/product-details.png)
+![Doctor]<img width="2346" height="1524" alt="D-list" src="https://github.com/user-attachments/assets/50756283-5be2-443f-9d74-0e8357f93e8f" />
 
----
-
-## Shopping Cart
-
-![Cart](screenshots/cart.png)
+<img width="2828" height="1540" alt="Dlist2" src="https://github.com/user-attachments/assets/54e8d5fc-bba7-4688-83da-1f252d1e0514" />
 
 ---
 
-## Checkout
+## Patient List Page
 
-![Checkout](screenshots/checkout.png)
+![Patient]<img width="2840" height="1538" alt="Screenshot 2026-07-06 115757" src="https://github.com/user-attachments/assets/8264edc6-2b77-4323-b285-cd63c32ccdef" />
+
 
 ---
 
-## User Dashboard
+## Appointment Page
 
-![User Dashboard](screenshots/user-dashboard.png)
+![Appointment]<img width="2824" height="1524" alt="image" src="https://github.com/user-attachments/assets/ec79545b-b0fa-4e20-92af-3c6cde6f6bfa" />
+<img width="2846" height="1540" alt="AppointmentList" src="https://github.com/user-attachments/assets/9e9db10d-4273-4e1c-8e71-5c5a11789037" />
+
+
+---
+
+## Specializations View 
+
+![Specializations]<img width="2830" height="1532" alt="specialization" src="https://github.com/user-attachments/assets/bb21d0ed-24b6-40bc-b53b-0f3d67706b4e" />
+
+
+---
+
+## Patient Dashboard
+
+![Patient Dashboard]<img width="2838" height="1534" alt="PataientDeshboard" src="https://github.com/user-attachments/assets/e8655213-18c1-49bc-8524-9426157bece6" />
+
 
 ---
 
 ## Admin Dashboard
 
-![Admin Dashboard](screenshots/admin-dashboard.png)
+![Admin Dashboard]<img width="2842" height="1562" alt="D_adminDesh" src="https://github.com/user-attachments/assets/18d9e188-8330-4455-9d21-a705870768c0" />
+
 
 ---
-
-
-
 
 # ✨ Key Features
 
