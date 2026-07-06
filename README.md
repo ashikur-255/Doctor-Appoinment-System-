@@ -35,6 +35,53 @@ The project follows the **MVC Architecture**, ensuring clean code organization, 
 
 ---
 
+# 📸 Screenshots
+
+## Home Page
+
+![Home](screenshots/home.png)
+
+---
+
+## Shop Page
+
+![Shop](screenshots/shop.png)
+
+---
+
+## Product Details
+
+![Product](screenshots/product-details.png)
+
+---
+
+## Shopping Cart
+
+![Cart](screenshots/cart.png)
+
+---
+
+## Checkout
+
+![Checkout](screenshots/checkout.png)
+
+---
+
+## User Dashboard
+
+![User Dashboard](screenshots/user-dashboard.png)
+
+---
+
+## Admin Dashboard
+
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+---
+
+
+
+
 # ✨ Key Features
 
 ## 👨‍⚕️ Patient Portal
